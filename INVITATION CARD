@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You're Invited!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+          
+            background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Montserrat', sans-serif;
+            color: #555;
+            padding: 20px;
+        }
+
+        .invitation-card {
+            background: #fff0f3;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(238, 156, 167, 0.3);
+            border: 2px dashed #ffb3c1;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .invitation-card::before, .invitation-card::after {
+            content: '꧁';
+            position: absolute;
+            font-size: 24px;
+            opacity: 0.7;
+        }
+
+        .invitation-card::before {
+            top: 15px;
+            left: 20px;
+        }
+
+        .invitation-card::after {
+            bottom: 15px;
+            right: 20px;
+        }
+
+        .tagline {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #d46a84;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 65px;
+            color: #b83b5e;
+            margin-bottom: 15px;
+            line-height: 1;
+        }
+
+        .message {
+            font-size: 15px;
+            color: #ED7ADB;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            font-weight: 300;
+        }
+
+        .event-details {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #ffd1d8;
+        }
+
+        .detail-item {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .detail-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-item strong {
+            color: #b83b5e;
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 2px;
+        }
+
+        .rsvp-btn {
+            background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 100%);
+            color: WHITE;
+            border: none;
+            padding: 12px 35px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            border-radius: 30px;
+            cursor: pointer;
+            text-transform: uppercase;
+            box-shadow: 0 5px 15px rgba(255, 117, 140, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .rsvp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(255, 117, 140, 0.6);
+            background: linear-gradient(135deg, #ff5e7e 0%, #ff6da6 100%);
+        }
+
+        .footer-note {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitation-card">
+        <div class="tagline">You're Cordially InviTED</div>
+        <h1>You're Invited!</h1>
+        <p class="message">Grab your favorite outfit and get ready for a fabulous celebration filled with good vibes, treats, and laughter!</p>
+
+        <div class="event-details">
+            <div class="detail-item">
+                <strong>When</strong>
+                Monday, May 24, 2027 at 1:00 PM
+            </div>
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 12px 0;">
+            <div class="detail-item">
+                <strong>Where</strong>
+                Jollibee Makati City
+            </div>
+            <hr style="border: 0; border-top: 1px solid #eee; margin: 12px 0;">
+            <div class="detail-item">
+                <strong>Dress Code</strong>
+                Pastel Color/ Shades of Pink & White 🤍
+            </div>
+        </div>
+        <a href="https://facebook.com/jessamae.bo.349407" class="rsvp-btn" onclick="alert('Thank you for RSVPing! Can\'t wait to see you! 🌸')">RSVP Now</a>
+
+        <div class="footer-note">Kindly respond by MAY 10, 2027</div>
+    </div>
+
+</body>
+</html>
